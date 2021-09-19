@@ -5,7 +5,7 @@ Class that implements a "view" for abstracting elements of a client-side user in
 Property|Type|Description
 --------|----|-----------
 _elem | yngwieElement | yngwieElement of view
-_fns | [FUNCTION] | Functions that are applied to [yngwieElement](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Element) of view when view is rendered
+_fns | [yngwieElement -> yngwieElement] | Functions that are applied to [yngwieElement](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Element) of view when view is rendered
 _node | ELEMENT | Stores reference to rendered view
 _children | [yngwieView] | Child views of this view
 
@@ -76,5 +76,5 @@ Returns NODE for given target and context. Throw yngwieError exception if value 
 
 <a id="static_render" />
 
-### YngwieView.render :: ynviewView, STRING|ELEMENT|VOID, DOCUMENT|VOID -> ELEMENT
+### YngwieView.render :: yngwieView, STRING|ELEMENT|VOID, DOCUMENT|VOID -> ELEMENT
 Renders given view and all of it children using given target and context.
