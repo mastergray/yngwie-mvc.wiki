@@ -1,14 +1,14 @@
-## YngwieMVC.Model ([YngwieModel]())
-### [CONSTRUCTOR]()
+## YngwieMVC.Model ([YngwieModel](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Model))
+### [CONSTRUCTOR](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Model#model)
 ### Instance Methods
-- state
-- update
-- each
-- prop
+- [state](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Model#state)
+- [update](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Model#update)
+- [each](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Model#each)
+- [prop](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Model#prop)
 ### Static Methods
-- init
-- resolveScope
-- setAsModel
+- [init](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Model#init)
+- [resolveScope](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Model#resolveScope)
+- [setAsModel](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Model#setAsModel)
 
 ## YngwieMVC.View ([YngwieView]())
 ### [CONSTRUCTOR]()
