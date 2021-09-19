@@ -63,7 +63,7 @@ model.update(state => {
 }).state();                  // {"x":4, "y":2, "z":{"p":4, "q":[4,5,6]}}
 ```
 
-<a id="update" />
+<a id="each" />
 
 ### yngwieModel.each :: STRING|(yngwieModel -> VOID), (yngwieModel -> VOID)|VOID -> VOID
 Applies function to every element of scope, if only function is given then it's applied to every element of state. A [yngwieError](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Error) is thrown if argument is not either a STRING or a FUNCTION.
