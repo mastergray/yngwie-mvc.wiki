@@ -28,12 +28,12 @@
 - [setAsNode](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#setAsNode)
 - [render](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#static_render)
 
-## YngwieMVC.Controller ([YngwieController]())
-### [CONSTRUCTOR]()
+## YngwieMVC.Controller ([YngwieController](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Controller))
+### [CONSTRUCTOR](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Controller#controller)
 ### Instance Methods
-- isRegistered
-- register
-- unregister
-- signal
+- [isRegistered](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Controller#isReigstered)
+- [register](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Controller#register)
+- [unregister](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Controller#unregister)
+- [signal](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Controller#signal)
 ### Static Methods
-- init
+- [init](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Controller#init)
