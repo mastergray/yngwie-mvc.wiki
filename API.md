@@ -10,23 +10,23 @@
 - [resolveScope](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Model#resolveScope)
 - [setAsModel](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.Model#setAsModel)
 
-## YngwieMVC.View ([YngwieView]())
-### [CONSTRUCTOR]()
+## YngwieMVC.View ([YngwieView](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View))
+### [CONSTRUCTOR](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#view)
 ### Instance Methods
-- elem
-- modify
-- on
-- text
-- append
-- appends
-- render
-- renderAgain
-- inject
+- [elem](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#elem)
+- [modify](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#modify)
+- [on](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#on)
+- [text](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#text)
+- [append](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#append)
+- [appends](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#appends)
+- [render](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#render)
+- [renderAgain](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#renderAgain)
+- [inject](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#inject)
 ### Static Methods
-- init
-- is
-- setAsNode
-- render
+- [init](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#init)
+- [is](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#is)
+- [setAsNode](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#setAsNode)
+- [render](https://github.com/mastergray/yngwie-mvc/wiki/YngwieMVC.View#static_render)
 
 ## YngwieMVC.Controller ([YngwieController]())
 ### [CONSTRUCTOR]()
