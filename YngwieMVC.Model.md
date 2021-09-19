@@ -50,14 +50,14 @@ let model = new YngwieMVC.Model({
 
 // Double value of "x":
 model.update("x", (state,x) => x*2) 
-model.state("x");             // 4
+model.state("x");             // 2
 
 // Add one to "y" and "p":
 model.update(state => {       
   state.y += 1
   state.z.p += 1 
   return state;
-}).state();                  // {"x":4, "y":2, "z":{"p":4, "q":[4,5,6]}}
+}).state();                  // {"x":2, "y":2, "z":{"p":4, "q":[4,5,6]}}
 ```
 
 <a id="each" />
