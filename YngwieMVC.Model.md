@@ -49,10 +49,7 @@ let model = new YngwieMVC.Model({
 });
 
 // Double value of "x":
-model.update("x", (state,x) => {
-  state.x = x*2;
-  return state;
-}); 
+model.update("x", (state,x) => x*2) 
 model.state("x");             // 4
 
 // Add one to "y" and "p":
@@ -71,7 +68,7 @@ Applies function to every element of scope, if only function is given then it's 
 <a id="prop" />
 
 ### yngwieModel.prop :: STRING, \*|VOID -> yngwieModel|\*
-Sets or gets property from model.
+Sets or gets property from model. A [yngwieError](https://github.com/mastergray/yngwie-js/wiki/Yngwie.Error) is thrown if ID of property does not exist.
 
 <a id="init" />
 
